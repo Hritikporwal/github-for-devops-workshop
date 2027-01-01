@@ -2,4 +2,7 @@ def hello():
     """
     this is demo
     """
-print("hello dosto")
+    return "hello dosto"
+
+
+hello()
